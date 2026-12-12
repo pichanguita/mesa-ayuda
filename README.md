@@ -25,3 +25,6 @@ Sistema para registrar y atender solicitudes de soporte técnico dentro de una e
 - Base de datos: PostgreSQL
 - Backend: Node.js + Express (API REST)
 - Frontend: Angular (panel de soporte) y React (portal del empleado)
+## Avance del curso
+- [x] Lección 1: herramientas instaladas y primer commit
+- [ ] Lección 2: proyecto en GitHub
